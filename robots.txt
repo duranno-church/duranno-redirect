@@ -1,0 +1,21 @@
+User-agent: *
+Disallow: /
+
+# 링크 미리보기(썸네일) 수집기는 허용 — 카카오톡·페이스북·X·슬랙 등
+User-agent: kakaotalk-scrap
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+User-agent: Discordbot
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
